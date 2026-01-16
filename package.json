@@ -1,0 +1,12 @@
+{
+  "name": "agent-electronizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scans a folder for HTML and builds Electron installer in one shot",
+  "scripts": {
+    "build": "pkg agent-electronizer.js -t node18-win-x64 -o agent-electronize.exe"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}
